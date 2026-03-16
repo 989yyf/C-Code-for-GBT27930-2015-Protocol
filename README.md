@@ -1,4 +1,4 @@
-# C-Code-for-GB-T27930---2015-Protocol / GB-T 27930-2015协议C代码实现
+# C-Code-for-GBT27930/2015-Protocol
 
 A C library for implementing GB/T 27930-2015, the Chinese national protocol for electric vehicle (EV) and charging station communication. Designed for embedded systems.
 这是一个用于实现GB/T 27930-2015中国电动汽车与充电站通信国家协议的C语言库。专为嵌入式系统设计。
